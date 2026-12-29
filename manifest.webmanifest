@@ -1,7 +1,7 @@
 {
-  "name": "JK Tracker — Entrenamiento y hábitos",
-  "short_name": "JK Tracker",
-  "description": "Entrenamiento, batch cooking y progreso para Jose y Kely.",
+  "name": "JK Home — Nuestro día a día",
+  "short_name": "JK Home",
+  "description": "Tareas, agenda, notas, mascotas y salud de Jose y Kely.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
